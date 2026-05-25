@@ -1,0 +1,22 @@
+vendorId,vendorName,vendorCountry,vendorStatus,taxId,email,addressLine1,city,postalCode,sourceSystem,lastUpdated
+V10001,Global Tech GmbH,Germany,ACTIVE,DE123456789,ap@globaltech.de,"Hauptstrasse 12, Building A",Berlin,10115,SAP_ECC,2026-05-01
+V10002,Acme Industrial Inc,USA,ACTIVE,US99887766,vendor.master@acme.com,"500 Market Street, Suite 210",San Francisco,94105,SAP_S4,2026-05-02
+V10003,Blue Ocean Logistics,France,ACTIVE,FR4455667788,contact@blueocean.fr,"18 Rue de la Paix",Paris,75002,SAP_ECC,2026-05-03
+V10004,Nordic Medical Supplies,Sweden,INACTIVE,SE5566778899,info@nordicmed.se,"Kungsgatan 8",Stockholm,11143,SAP_S4,2026-05-04
+V10005,Tokyo Components Ltd,Japan,ACTIVE,JP1122334455,orders@tokyocomponents.jp,"1-4-5 Marunouchi",Tokyo,1000005,SAP_ECC,2026-05-05
+V10006,Publicis Live,Germany,ACTIVE,DE7788990011,finance@publicislive.de,"Friedrichstrasse 99, Floor 3",Berlin,10117,SAP_CPI,2026-05-06
+V10007,Qatar Airways Tower Supplier,Qatar,ACTIVE,QA33445566,ap@qatarsupplier.qa,"Qatar Airways Tower 3, Office 1204",Doha,00000,SAP_S4,2026-05-07
+V10008,Andes Mining Partners,Chile,PENDING,CL6677889900,ap@andesmining.cl,"Av. Apoquindo 4501",Santiago,7550000,SAP_ECC,2026-05-08
+V10009,,USA,ACTIVE,US111222333,missing.name@example.com,"88 Industrial Road",Dallas,75201,SAP_ECC,2026-05-09
+V10010,Invalid Country Vendor,Spain,ACTIVE,ES123123123,contact@invalidcountry.es,"Calle Mayor 10",Madrid,28013,SAP_ECC,2026-05-10
+V10011,Bad Email Vendor,Germany,ACTIVE,DE333222111,bad-email-format,"Musterweg 5",Munich,80331,SAP_CPI,2026-05-11
+V10012,Missing Status Vendor,France,,FR111999222,ap@missingstatus.fr,"10 Avenue Victor Hugo",Lyon,69002,SAP_S4,2026-05-12
+V10013,Address With Tab Vendor,USA,ACTIVE,US444555666,tab@example.com,"100 Main Street	Suite 400",Chicago,60601,SAP_ECC,2026-05-13
+V10014,Line Break Vendor,USA,ACTIVE,US777888999,linebreak@example.com,"200 River Road
+Building B",Austin,73301,SAP_ECC,2026-05-14
+V10015,"Quoted Vendor ""A"" GmbH",Germany,ACTIVE,DE101010101,quoted@example.de,"Rama 1 Road, Unit ""A""",Hamburg,20095,SAP_S4,2026-05-15
+V10016,Duplicate Vendor Germany,Germany,ACTIVE,DE123456789,duplicate@example.de,"Hauptstrasse 12, Building A",Berlin,10115,SAP_ECC,2026-05-16
+V10017,Whitespace Vendor , Germany , ACTIVE , DE909090909 , whitespace@example.de ,"  42 Clean Street  ", Frankfurt ,60311,SAP_ECC,2026-05-17
+V10018,Broken Quote Vendor,Germany,ACTIVE,DE565656565,broken@example.de,"999/9 Rama 1 Rd.,"A",Berlin,10119,SAP_ECC,2026-05-18
+V10019,Too Few Columns Vendor,Germany,ACTIVE
+V10020,Extra Column Vendor,USA,ACTIVE,US121212121,extra@example.com,"55 Extra Field Ave",New York,10001,SAP_S4,2026-05-20,UNEXPECTED_EXTRA_VALUE

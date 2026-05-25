@@ -1,0 +1,17 @@
+<vendors>
+  <vendor>
+    <vendorId>V1001</vendorId>
+    <vendorName>Global Techh </vendorName>
+    <country> Germany </country>
+    <status> Active </status>
+  </vendor>
+
+  <vendor>
+    <vendorId>V10002</vendorId>
+        <vendorName>Acme Industrial</vendorName>
+        <country>USA</country>
+        <status>INACTIVE</status>
+  </vendor>
+
+</vendors>
+     
